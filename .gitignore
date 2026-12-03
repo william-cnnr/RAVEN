@@ -1,0 +1,95 @@
+﻿
+# ==========================================
+# RAVEN - GIT IGNORE
+# ==========================================
+
+# Python environments
+.venv/
+venv/
+env/
+**/.venv/
+**/.venv-*/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# AI models and Hugging Face cache
+/models/
+/**/huggingface/hub/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+
+# Voice models and generated outputs
+/voice-lab/outputs/
+/voice-lab/models-sherpa/
+/voice-lab/*.onnx
+/voice-lab/*.wav
+
+# Package caches
+/uv-cache/
+/pip-cache/
+.cache/
+**/.cache/
+
+# Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies/
+**/ephemeral/
+**/GeneratedPluginRegistrant.java
+**/.plugin_symlinks/
+
+# Flutter build
+/build/
+/desktop/build/
+
+# Android local and generated files
+**/local.properties
+**/.gradle/
+**/captures/
+**/key.properties
+**/*.iml
+
+# Windows build artifacts
+*.dll
+*.dll.exp
+*.dll.lib
+*.pdb
+*.exe
+*.obj
+*.lib
+
+# Logs and temporary files
+/logs/
+temp/
+*.log
+*.tmp
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Flutter generated metadata
+.flutter-plugins-dependencies
+
+# IDE project files
+*.iml
