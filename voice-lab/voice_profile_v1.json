@@ -1,0 +1,19 @@
+﻿{
+    "profile_name": "RAVEN Voice Profile V1",
+    "engine": "chatterbox",
+    "engine_version": "0.1.7",
+    "device": "cuda",
+    "sample_rate": 24000,
+    "language": "English",
+    "voice_reference": "D:/RAVEN/voice-lab/references/ultron_reference.wav",
+    "output_directory": "D:/RAVEN/voice-lab/outputs",
+    "default_output": "raven_voice.wav",
+    "voice_style": {
+        "gender": "male",
+        "depth": "very deep",
+        "tone": "cold",
+        "character": "mechanical, futuristic, authoritative",
+        "style": "hybrid elegant and mechanical",
+        "intensity": "extreme"
+    }
+}
